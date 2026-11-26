@@ -9,7 +9,7 @@ Mi camino aprendiendo HTML desde cero, construyendo un proyecto por módulo.
 | [00 - Cómo funciona la web](00-como-funciona-la-web/notas.md) | Resumen con mis palabras | Completado |
 | [01 - Primeros pasos](01-primeros-pasos/teoria.md) | [Página "Sobre mí"](01-primeros-pasos/proyecto/index.html) | Completado |
 | [02 - Texto y enlaces](02-texto-y-enlaces/teoria.md) | [Ficha de Hollow Knight](02-texto-y-enlaces/proyecto/index.html) | Completado |
-| 03 - Agrupar y listar | Receta o top 10 | Pendiente |
+| [03 - Agrupar y listar](03-agrupar-y-listar/teoria.md) | [Top 5 de jefes](03-agrupar-y-listar/proyecto/index.html) | Completado |
 | 04 - Semántica y estilos básicos | Página personal con estructura completa | Pendiente |
 | 05 - Multimedia y tablas | Galería o página de un juego favorito | Pendiente |
 | 06 - Formularios | Formulario de contacto | Pendiente |
@@ -31,3 +31,7 @@ NN-nombre-del-modulo/
 ## Proyectos en línea
 
 Los enlaces de GitHub Pages se agregarán aquí a medida que publique los proyectos.
+
+## Nota sobre las imágenes
+
+Las imágenes del proyecto del módulo 03 no se incluyen en el repositorio porque son arte de Team Cherry. En GitHub se verá el texto alternativo en su lugar.

@@ -1,6 +1,6 @@
 # Módulo 03: Agrupar y listar
 
-> Estado: en progreso.
+> Estado: completado.
 
 ## Agrupar contenido: div y span
 
@@ -197,10 +197,22 @@ Pares de término y descripción.
 - `abbr` necesita `title` para ser útil.
 - `del`, `ins` y `s` se parecen visualmente, pero cada una tiene un
   significado distinto.
+- Un `id` sirve para enlaces internos: `<a href="#top">` lleva al elemento
+  con `id="top"`.
+- Las imágenes con derechos de autor no se suben a un repo público; se
+  agregan al `.gitignore`.
+
+## Proyecto
+Top 5 de jefes de Hollow Knight: [proyecto/index.html](proyecto/index.html)
+
+Cumple los 14 requisitos, más los retos extra (`address` e imágenes).
+
+> Las imágenes del proyecto no se incluyen en el repositorio porque son arte
+> de Team Cherry.
 
 ## Pendiente
 - [x] Ejercicio: div, span, id y class
 - [x] Ejercicio: listas
 - [x] Ejercicio: citas y cambios en el texto
-- [ ] Proyecto: receta o top 10
-- [ ] Completar "Lo que aprendí" al terminar el módulo
+- [x] Proyecto: top 5 de jefes
+- [x] Completar "Lo que aprendí"
